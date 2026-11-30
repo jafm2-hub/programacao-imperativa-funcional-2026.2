@@ -1,0 +1,61 @@
+Questão 01. Associação do else em Decisões Aninhadas (Cap. 4) — Analise o trecho de
+código a seguir e assinale a alternativa que apresenta a saída exata gerada no console:
+
+b) Y e, em seguida, Z.
+
+
+Questão 02. Fall-Through no switch-case (Cap. 4) — Considerando o código abaixo, qual é
+o valor impresso para a variável t?
+
+c) 5
+
+
+Questão 05. Passagem de Parâmetros por Valor (Cap. 5) — Observe o programa abaixo e
+assinale o que será exibido na tela:
+
+d) 3 7
+
+
+Questão 06. Rastreamento de Função Recursiva (Cap. 5) — Considere a função recursiva a
+seguir. Qual é o valor retornado pela chamada f(4)?
+
+
+int f(int n) {
+if (n <= 1) return 1;
+return n + f(n - 1);
+}
+
+a) 10
+
+
+Questão 10. Elementos de uma Matriz (Cap. 7) — Dada a matriz abaixo, qual é o valor
+impresso pelo comando printf?
+
+c) 15
+
+
+Questão 11. Strings e o Terminador Nulo (Cap. 7) — Analise o código abaixo e assinale a
+saída produzida:
+
+b) 9 PROVA2026
+
+
+Questão 16. Atribuição de Estruturas (Cap. 8) — Observe o código a seguir e assinale a
+saída gerada:
+
+c) 1 9
+
+
+Questão 17. Tamanho de uma União (Cap. 8) — Considere a união abaixo, em um
+compilador em que int ocupa 4 bytes e double ocupa 8 bytes. Qual é o valor de sizeof(Dado)?
+
+d) 8
+
+
+
+
+
+
+
+
+
